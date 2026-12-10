@@ -9,7 +9,7 @@
     "render": "remotion render src/index.ts BrandForwardDemo out/brandforward-demo.mp4 --codec h264 --crf 20"
   },
   "dependencies": {
-    "@remotion/cli": "4.0.541",
+    "@remotion/cli": "4.0.549",
     "@remotion/google-fonts": "4.0.541",
     "@remotion/media-utils": "4.0.541",
     "@types/react": "19.1.6",
